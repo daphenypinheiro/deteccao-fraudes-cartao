@@ -81,7 +81,7 @@ Avaliação com limiar de decisão de 0.50:
 | Métrica | Resultado |
 |---|---:|
 | Precisão (fraude) | 0.8404 |
-| Recall (fraude) | 0.8061 |
+| Recall (fraude) | 0.8061 | 
 | F1-score (fraude) | 0.8229 |
 | ROC-AUC | 0.9772 |
 | Average Precision | 0.8432 |
