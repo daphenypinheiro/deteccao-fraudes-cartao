@@ -32,12 +32,82 @@ São comparados:
 
 As métricas finais devem ser preenchidas após executar o notebook:
 
-| Modelo | Precisão (fraude) | Recall (fraude) | F1 (fraude) |
-|---|---:|---:|---:|
-| Regressão Logística | preencher | preencher | preencher |
-| Random Forest | preencher | preencher | preencher |
-| XGBoost | preencher | preencher | preencher |
-| Random Forest tunado | preencher | preencher | preencher |
+### Resultados dos modelos
+
+| Modelo | Precisão (fraude) | Recall (fraude) | F1-score (fraude) | ROC-AUC | Average Precision |
+|---|---:|---:|---:|---:|---:|
+| Regressão Logística | 0.0603 | 0.9184 | 0.1131 | 0.9711 | 0.7113 |
+| Random Forest | 0.9487 | 0.7551 | 0.8409 | 0.9467 | 0.8607 |
+| XGBoost | 0.7391 | 0.8673 | 0.7981 | 0.9820 | 0.8682 |
+| Random Forest otimizado | 0.8404 | 0.8061 | 0.8229 | 0.9772 | 0.8432 |
+
+### Ajuste do limiar de decisão
+
+Foram testados os limiares 0.50, 0.40, 0.30, 0.20 e 0.10 no modelo XGBoost.
+
+O limiar 0.50 apresentou o maior F1-score (0.7981) entre os valores testados. Com a redução do limiar, o recall aumentou, mas a precisão diminuiu.
+
+### Otimização com GridSearchCV
+
+Melhores parâmetros encontrados para o Random Forest:
+
+- max_depth: 12
+- min_samples_leaf: 2
+- n_estimators: 150
+
+Melhor recall médio na validação cruzada: 0.7792.
+
+### Resultado do Random Forest otimizado
+
+- Precisão para fraude: 0.8404
+- Recall para fraude: 0.8061
+- F1-score para fraude: 0.8229
+- ROC-AUC: 0.9772
+- Average Precision: 0.8432
+
+### Conclusão
+
+O projeto demonstrou a aplicação de técnicas de Machine Learning para detecção de fraudes em cartões de crédito. Foram comparados três modelos e realizada a otimização de hiperparâmetros do Random Forest.
+
+Os resultados mostram que a avaliação deve considerar diferentes métricas, principalmente precisão e recall, devido ao desequilíbrio entre transações legítimas e fraudulentas.
+
+### Resultados dos modelos
+
+| Modelo | Precisão (fraude) | Recall (fraude) | F1-score (fraude) | ROC-AUC | Average Precision |
+| Regressão Logística | 0.0603 | 0.9184 | 0.1131 | 0.9711 | 0.7113 |
+| Random Forest | 0.9487 | 0.7551 | 0.8409 | 0.9467 | 0.8607 |
+| XGBoost | 0.7391 | 0.8673 | 0.7981 | 0.9820 | 0.8682 |
+| Random Forest otimizado | 0.8404 | 0.8061 | 0.8229 | 0.9772 | 0.8432 |
+
+### Ajuste do limiar de decisão
+
+Foram testados os limiares 0.50, 0.40, 0.30, 0.20 e 0.10 no modelo XGBoost.
+
+O limiar 0.50 apresentou o maior F1-score (0.7981) entre os valores testados. Com a redução do limiar, o recall aumentou, mas a precisão diminuiu.
+
+### Otimização com GridSearchCV
+
+Melhores parâmetros encontrados para o Random Forest:
+
+- max_depth: 12
+- min_samples_leaf: 2
+- n_estimators: 150
+
+Melhor recall médio na validação cruzada: 0.7792.
+
+### Resultado do Random Forest otimizado
+
+- Precisão para fraude: 0.8404
+- Recall para fraude: 0.8061
+- F1-score para fraude: 0.8229
+- ROC-AUC: 0.9772
+- Average Precision: 0.8432
+
+### Conclusão
+
+O projeto demonstrou a aplicação de técnicas de Machine Learning para detecção de fraudes em cartões de crédito. Foram comparados três modelos e realizada a otimização de hiperparâmetros do Random Forest.
+
+Os resultados mostram que a avaliação deve considerar diferentes métricas, principalmente precisão e recall, devido ao desequilíbrio entre transações legítimas e fraudulentas.
 
 ## Limiar de decisão
 
