@@ -90,9 +90,7 @@ Avaliação com limiar de decisão de 0.50:
 
 As cinco variáveis que apresentaram maior importância na análise foram V14, V12, V4, V10 e V3. Esses atributos tiveram maior influência nas previsões realizadas pelo modelo Random Forest, conforme a análise de importância SHAP. A análise SHAP permite compreender a contribuição das variáveis para as previsões do modelo, sem estabelecer relações de causalidade.
 
-**Principais observações SHAP:** a completar após registrar as variáveis mais relevantes observadas no gráfico gerado pelo notebook.
-
-SHAP explica o comportamento do modelo, mas não demonstra causalidade. Como as variáveis `V1` a `V28` são componentes PCA anonimizados, sua interpretação direta é limitada.
+**Principais observações SHAP:** As cinco variáveis que apresentaram maior importância na análise foram V14, V12, V4, V10 e V3. Esses atributos tiveram maior influência nas previsões realizadas pelo modelo Random Forest, conforme a análise de importância SHAP. A análise SHAP permite compreender a contribuição das variáveis para as previsões do modelo, sem estabelecer relações de causalidade.
 
 ## Conclusão
 
