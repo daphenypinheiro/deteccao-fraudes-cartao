@@ -88,7 +88,7 @@ Avaliação com limiar de decisão de 0.50:
 
 ## Explicabilidade com SHAP
 
-O projeto utiliza SHAP para interpretar a influência das variáveis nas previsões do modelo Random Forest.
+As cinco variáveis que apresentaram maior importância na análise foram V14, V12, V4, V10 e V3. Esses atributos tiveram maior influência nas previsões realizadas pelo modelo Random Forest, conforme a análise de importância SHAP. A análise SHAP permite compreender a contribuição das variáveis para as previsões do modelo, sem estabelecer relações de causalidade.
 
 **Principais observações SHAP:** a completar após registrar as variáveis mais relevantes observadas no gráfico gerado pelo notebook.
 
